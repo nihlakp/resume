@@ -1,0 +1,126 @@
+{
+  "_note": "Your details have been filled in. Replace blank values and placeholders with your own information. Keep the structure and keys unchanged. You can add or remove entries as needed.",
+  "page": {
+    "size": "A4"
+  },
+  "header": {
+    "name": "NIHLA KP",
+    "job_title": "",
+    "location": "Kerala, India",
+    "contacts": [
+      {
+        "type": "phone",
+        "text": "+91 8157997430",
+        "url": ""
+      },
+      {
+        "type": "email",
+        "text": "nihlakp2006@gmail.com",
+        "url": ""
+      },
+      {
+        "type": "linkedin",
+        "text": "Nihla Kp",
+        "url": ""
+      },
+      {
+        "type": "github",
+        "text": "nihlakp",
+        "url": ""
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "dates": "2024 – 2028",
+      "detail": "B.Tech – Artificial Intelligence and Data Science",
+      "score_label": "CGPA",
+      "score": "",
+      "location": "Tamil Nadu, India"
+    },
+    {
+      "institution": "PPMHSS Kottukkara",
+      "dates": "",
+      "detail": "Higher Secondary",
+      "score_label": "Percentage",
+      "score": "",
+      "location": "Kerala, India"
+    }
+  ],
+  "coursework_skills": [
+    "problem Solving",
+    "communication",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Object-Oriented Programming",
+  ],
+  "projects": [
+    {
+      "name": "WanderWise",
+      "url": "",
+      "tech_stack": "HTML, CSS, JavaScript, Python, FastAPI",
+      "date": "",
+      "bullets": [
+        "Developed a travel discovery and destination exploration platform.",
+        "Implemented destination search, filtering, and favorites.",
+        "Integrated backend APIs and interactive map functionality."
+      ]
+    },
+    {
+      "name": "Cloud-Based Online File Storage System",
+      "url": "",
+      "tech_stack": "Python, Flask, Firebase",
+      "date": "",
+      "bullets": [
+        "Developed a cloud-based file storage application.",
+        "Implemented file upload, storage, and management features."
+      ]
+    }
+  ],
+  "internship": [
+    {
+      "company": "CodeAlpha",
+      "url": "",
+      "role": "Python Intern",
+      "dates": "",
+      "location": "Remote",
+      "bullets": [
+        "Completed a one-month Python internship.",
+        "Worked on practical Python projects and programming tasks."
+      ]
+    }
+  ],
+  "technical_skills": [
+    {
+      "label": "Languages",
+      "items": "Python, Java, SQL, C"
+    },
+    {
+      "label": "Developer Tools",
+      "items": "VS Code, Git, GitHub, Antigravity"
+    },
+    {
+      "label": "Technologies/Frameworks",
+      "items": "HTML, CSS, JavaScript, FastAPI, Flask, Firebase"
+    }
+  ],
+  "extracurricular": [
+    {
+      "organization": "HackZen'26",
+      "url": "",
+      "role": "Participant",
+      "dates": "",
+      "location": "",
+      "bullets": [
+        "Participated in a National-Level Technical Fest."
+      ]
+    }
+  ],
+  "certifications": [
+    "Python Internship – CodeAlpha",
+    "OS Code SIH 2026",
+    "Infosys Spring Board"
+  ]
+}
